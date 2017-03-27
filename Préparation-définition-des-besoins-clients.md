@@ -1,7 +1,14 @@
 Préparation de l'entretien de définition des besoins
 ----------------------------------------------------
 Préparation du premier entretien avec le product owner
-
+### Besoins du client
+* Plateforme permettant de poser des questions à la communauté ;
+* Possibilité de tagger les questions par catégorie ;
+* 2 types d'accès :
+  + Profil observateur : peut lire les questions, mais ne peut ni y répondre ni en poser ;
+  + Profil utilisateur : peut lire, répondre et poser des questions ;
+  + Identité visuelle de la WCS à conserver (voir site web officiel) ;
+  + Moteur de recherche ;
 ### Questions
 * Site responsive ?
 * Reprise de la charte graphique existante ?
