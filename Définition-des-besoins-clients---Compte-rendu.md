@@ -1,5 +1,5 @@
 # Compte-rendu entretien PO
-Compte-rendu de l'entretien de définition des besoins.
+Compte-rendu de l'entretien de définition des besoins.  
 Date : 22 mars 2017 à 16h00.
 
 ### Objectifs de la plateforme
