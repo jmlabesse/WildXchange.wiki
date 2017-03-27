@@ -1,7 +1,6 @@
-Compte-rendu entretien PO
-=========================
-## Compte-rendu de l'entretien de définition des besoins.
-## Date : 22 mars 2017 à 16h00.
+# Compte-rendu entretien PO
+Compte-rendu de l'entretien de définition des besoins.
+Date : 22 mars 2017 à 16h00.
 
 ### Objectifs de la plateforme
 La WCS souhaite lancer une plateforme d'échanges autour d'un **système de questions/réponses**.
