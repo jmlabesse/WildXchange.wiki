@@ -1,6 +1,6 @@
 Préparation de l'entretien de définition des besoins
 ----------------------------------------------------
-## Préparation du premier entretien avec le product owner
+Préparation du premier entretien avec le product owner
 
 ### Questions
 * Site responsive ?
