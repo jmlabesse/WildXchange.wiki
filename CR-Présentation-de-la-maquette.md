@@ -6,7 +6,7 @@ Date : 27 mars 2017 à 11h00.
 ### Objectifs de l'entretien
 La X-team a présenté une maquette se basant sur les besoins du client qui, pour bref rappel, est d'avoir une plateforme d'échange interne à la WCS concernant des questions/réponses dites techniques à la manière d'un stackoverflow.
 
-Le but précis de cet entretien est de présenter concrètement la maquette du futur site au client en le laissant d'ores et déjà la manipulation des différentes fonctionnalités. Et ainsi, voir ensemble les éventuelles modifications à apporter.
+Le but précis de cet entretien est de présenter concrètement la maquette du futur site au client en le laissant d'ores et déjà la manipulation des différentes fonctionnalités. Et ainsi, définir les éventuelles modifications à apporter.
 
 ### Modifications et fonctionnalités supplémentaires
 
