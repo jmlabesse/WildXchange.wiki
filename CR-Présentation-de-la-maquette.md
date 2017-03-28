@@ -4,11 +4,30 @@ Compte-rendu de l'entretien de présentation de la maquette.
 Date : 27 mars 2017 à 11h00.
 
 ### Objectifs de l'entretien
+La X-team a présenté une maquette se basant sur les besoins du client qui, pour bref rappel, est d'avoir une plateforme d'échange interne à la WCS concernant des questions/réponses dites techniques à la manière d'un stackoverflow.
 
-### Fonctionnalités supplémentaires
+Le but précis de cet entretien est de présenter concrètement la maquette du futur site au client en le laissant d'ores et déjà la manipulation des différentes fonctionnalités. Et ainsi, voir ensemble les éventuelles modifications à apporter.
+
+### Modifications et fonctionnalités supplémentaires
+
+Page d'Accueil: 
+* La rubrique actuelle Tags jugée inutile car redondante avec la documentation disponible dans la rubrique Ressources est remplacée par une rubrique Questions/Réponses. Plus pertinente, elle dirigera directement l'utilisateur sur la plateforme d'échanges.
+* Prévoir une modale notamment lors du clic sur la barre de recherche pour expliciter l'utilisation de la plateforme et sous quelle forme formuler sa recherche, en deux/trois lignes et soulignée par un exemple.
+
+Page Dashboard:
+* L'anticipation des besoins du client concernant l'identification du profil utilisateur par un border de couleur selon son appartenance (wilder, professionnel, staff)a été appréciée. Est à rajouter dans les informations générales de l'utilisateur, l'école ainsi que la promotion suivie pour les wilders; l'entreprise et le poste pour les professionnels/staff.
+
+Page Questions/Réponses et SearchResult:
+* Est à modifier la couleur des tags, trop présente.
+
+Page Ressources:
+* La plateforme Odyssey, plateforme d'éducation de la WCS est une ressource à mettre en évidence pour la plateforme wildXchange.
+
+De manière générale, l'identité visuelle est revue pour être définie comme une extension du site WCS car la plateforme se veut pour l'instant essentiellement interne. La maquette dans son ensemble répond aux besoins prioritaires du client. Les modifications apportées devront être validées pour le bon déroulé du développement du site.
 
 ### Validation du budget
 
-### Objectif et date du prochain entretien
-Le prochain entretien a été fixé au : .
-L'objectif pour cet entretien est de 
+Le budget alloué par le client de 10 000 euros est en accord avec le site proposé sur maquette.
+
+### Validation de la maquette
+La maquette sera adressée par mail avec ce même compte-rendu pour une validation avant lancement du développement. 
