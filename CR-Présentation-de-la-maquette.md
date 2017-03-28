@@ -15,13 +15,13 @@ Page d'Accueil:
 * Prévoir une modale notamment lors du clic sur la barre de recherche pour expliciter l'utilisation de la plateforme et sous quelle forme effectuer sa recherche, en deux/trois lignes soulignées par un exemple.
 
 Page Dashboard:
-* L'anticipation des besoins du client concernant l'identification du profil utilisateur par un border de couleur selon son appartenance (wilder, professionnel, staff)a été appréciée. Est à rajouter dans les informations générales de l'utilisateur, l'école ainsi que la promotion suivie pour les wilders; l'entreprise et le poste pour les professionnels/staff.
+* L'anticipation des besoins du client concernant l'identification du profil utilisateur par un border de couleur selon son appartenance (wilder, professionnel, staff) a été appréciée. Est à rajouter dans les informations générales de l'utilisateur, l'école ainsi que la promotion suivie pour les wilders; l'entreprise et le poste pour les professionnels/staff.
 
 Page Questions/Réponses et SearchResult:
 * Est à modifier la couleur des tags, trop présente.
 
 Page Ressources:
-* La plateforme Odyssey, plateforme d'éducation de la WCS est une ressource à mettre en évidence pour la plateforme wildXchange.
+* La plateforme Odyssey, plateforme d'éducation de la WCS est une ressource à mettre en évidence sur la plateforme wildXchange.
 
 De manière générale, l'identité visuelle est revue pour être définie comme une extension du site WCS car la plateforme se veut pour l'instant essentiellement interne. La maquette dans son ensemble répond aux besoins prioritaires du client. Les modifications apportées devront être validées pour le bon déroulé du développement du site.
 
