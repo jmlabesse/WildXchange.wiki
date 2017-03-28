@@ -26,8 +26,7 @@ Page Ressources:
 De manière générale, l'identité visuelle est revue pour être définie comme une extension du site WCS car la plateforme se veut pour l'instant essentiellement interne. La maquette dans son ensemble répond aux besoins prioritaires du client. Les modifications apportées devront être validées pour le bon déroulé du développement du site.
 
 ### Validation du budget
-
 Le budget alloué par le client de 10 000 euros est en accord avec le site proposé sur maquette.
 
 ### Validation de la maquette
-La maquette sera adressée par mail avec ce même compte-rendu pour une validation avant lancement du développement. 
+La nouvelle maquette sera adressée par mail avec ce même compte-rendu pour une validation avant lancement du développement. 
