@@ -20,7 +20,9 @@ Utilisation du modèle GitFlow Workflow.
 
 5) Mettre à jour régulièrement les branches 'develop' et 'master' :  
   `git fetch origin`  
+  `git checkout develop`  
   `git rebase origin/develop`  
+  `git checkout master`  
   `git rebase origin/master`
 
 6) Envoyer sa fonctionnalité "finie" :  
