@@ -11,12 +11,12 @@ Utilisation du modèle GitFlow Workflow.
   `git checkout -b develop origin/develop` _(crée une branche 'develop' locale qui suit la branche 'develop' du dépôt)_
 
 3) Création d'une nouvelle fonctionnalité :  
-  `git checkout -b _feature_ develop` _(crée une branche 'feature' basée sur la branche 'develop')_  
+  `git checkout -b feature develop` _(crée une branche 'feature' basée sur la branche 'develop')_  
 
 4) Travail sur la fonctionnalité (ajouts, modifs, ...) :  
   `git status`  
-  `git add _fichiers_`  
-  `git commit -m "_Message_"`
+  `git add ...`  
+  `git commit -m "Message"`
 
 5) Mettre à jour régulièrement les branches 'develop' et 'master' :  
   `git fetch origin`  
@@ -24,8 +24,8 @@ Utilisation du modèle GitFlow Workflow.
   `git rebase origin/master`
 
 6) Envoyer sa fonctionnalité "finie" :  
-  `git push origin _feature_`  
+  `git push origin feature`  
   Faire une **Pull Request** sur Github
 
 7) Supprimer la branche locale de la fonctionnalité :  
-  `git branch -d _feature_`  
+  `git branch -d feature`  
