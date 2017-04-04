@@ -6,4 +6,4 @@ Liste des documents
 3. CR présentation de la maquette
 
 ### Documents relatifs à l'organisation : 
-1. Fonctionnement du groupe pour git/Github
+1. Collaboration du groupe sous git/Github
