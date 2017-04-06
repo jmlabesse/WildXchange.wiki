@@ -2,7 +2,7 @@ Collaboration sous git/Github
 -----------------------------
 Utilisation du modèle GitFlow Workflow.
 
-1) Création d'une branche de développement :  
+1) Création d'une branche de développement sur le projet initial :  
   `git branch develop`  
   `git push -u origin develop`
 
@@ -11,7 +11,7 @@ Utilisation du modèle GitFlow Workflow.
   `git checkout -b develop origin/develop` _(crée une branche 'develop' locale qui suit la branche 'develop' du dépôt)_
 
 3) Création d'une nouvelle fonctionnalité :  
-  `git checkout -b feature develop` _(crée une branche 'feature' basée sur la branche 'develop')_  
+  `git checkout -b your_feature develop` _(crée une branche 'feature' basée sur la branche 'develop')_  
 
 4) Travail sur la fonctionnalité (ajouts, modifs, ...) :  
   `git status`  
@@ -26,8 +26,8 @@ Utilisation du modèle GitFlow Workflow.
   `git rebase origin/master`
 
 6) Envoyer sa fonctionnalité "finie" :  
-  `git push origin feature`  
-  Faire une **Pull Request** sur Github
+  `git push origin your_feature`  
+  Faire une **Pull Request** sur Github **de la branche your_feature vers la branche develop**
 
 7) Supprimer la branche locale de la fonctionnalité :  
-  `git branch -d feature`  
+  `git branch -d your_feature`  
